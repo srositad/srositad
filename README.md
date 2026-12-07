@@ -1,20 +1,9 @@
-### Hi there 👋
+<div align="center">
 
-<!--
-**srositad/srositad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="assets/avatar.gif" width="240" alt="Pixel avatar waving hello" />
 
-Here are some ideas to get you started:
+**AI Data Scientist**
 
-- 🔭 I’m currently working as ...
+<img src="assets/tech-stack.svg" alt="Python, PyTorch, TensorFlow, scikit-learn, Pandas, NumPy, PostgreSQL, Jupyter, Docker, Git, FastAPI, Hugging Face" />
 
-- 👯 I’m looking to collaborate ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
-- 🔭 I’m currently working as Data Scientist/AI Engineer ~ 
-- 👯 I’m looking to collaborate about anything!
-- ⚡ Fun fact: Really love to learning something new bout anything!
-- 💬 Travel, take some rand photos and eat are best combination ever 😋 
--->
+</div>
