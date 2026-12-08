@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/srositad/srositad/main/assets/avatar.gif" width="200" align="right" alt="Pixel avatar waving hello" />
 
-I love working with data and building AI and data products.
+I love working with data and building AI products.
 
 ### Tech I'm familiar with
 
