@@ -1,4 +1,4 @@
-## <img src="assets/capybara.svg" width="40" align="absmiddle" alt="Capybara" /> Hi, welcome!
+## <img src="assets/capybara.gif" height="40" align="absmiddle" alt="Capybara waving" /> Hi, welcome!
 
 <div align="center">
 
