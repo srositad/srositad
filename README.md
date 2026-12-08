@@ -20,9 +20,5 @@ I love working with data and building AI and data products.
 
 <br clear="right" />
 
-<img src="https://raw.githubusercontent.com/srositad/srositad/main/assets/happybara.png" width="110" align="right" alt="Happy capybara" />
-
 What I'm building now is at **Canaos Lab**.<br>
-Got an idea or a problem on your mind? Let's talk.
-
-<br clear="right" />
+Got an idea or a problem on your mind? Let's talk. <img src="https://raw.githubusercontent.com/srositad/srositad/main/assets/happybara.png" height="48" align="absmiddle" alt="Happy capybara" />
