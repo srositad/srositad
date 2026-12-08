@@ -1,3 +1,5 @@
+## <img src="assets/capybara.svg" width="40" align="absmiddle" alt="Capybara" /> Hi, welcome!
+
 <div align="center">
 
 <img src="assets/avatar.gif" width="240" alt="Pixel avatar waving hello" />
