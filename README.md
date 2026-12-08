@@ -1,11 +1,13 @@
 ## <img src="https://raw.githubusercontent.com/srositad/srositad/main/assets/capybara.gif" height="40" align="absmiddle" alt="Capybara waving" /> Hi, welcome!
 
+<img src="https://raw.githubusercontent.com/srositad/srositad/main/assets/avatar.gif" width="200" align="right" alt="Pixel avatar waving hello" />
+
 I love working with data and building AI and data products.
 
+### Tech stack I'm using
+
+<img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=3776AB" alt="Python" /> <img src="https://img.shields.io/badge/PyTorch-000000?style=flat-square&logo=pytorch&logoColor=EE4C2C" alt="PyTorch" /> <img src="https://img.shields.io/badge/TensorFlow-000000?style=flat-square&logo=tensorflow&logoColor=FF6F00" alt="TensorFlow" /> <img src="https://img.shields.io/badge/scikit--learn-000000?style=flat-square&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn" /> <img src="https://img.shields.io/badge/Pandas-000000?style=flat-square&logo=pandas&logoColor=E70488" alt="Pandas" /> <img src="https://img.shields.io/badge/NumPy-000000?style=flat-square&logo=numpy&logoColor=4DABCF" alt="NumPy" /> <img src="https://img.shields.io/badge/PostgreSQL-000000?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Jupyter-000000?style=flat-square&logo=jupyter&logoColor=F37626" alt="Jupyter" /> <img src="https://img.shields.io/badge/Docker-000000?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" /> <img src="https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=F05032" alt="Git" /> <img src="https://img.shields.io/badge/FastAPI-000000?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI" /> <img src="https://img.shields.io/badge/Hugging%20Face-000000?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" />
+
+<br clear="right" />
+
 What I'm building now is at **Canaos Lab**. Got an idea or a problem on your mind? Let's talk.
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/srositad/srositad/main/assets/avatar.gif" width="240" alt="Pixel avatar waving hello" />
-
-</div>
