@@ -2,7 +2,7 @@
 
 I love working with data and building AI and data products.
 
-I built **Canaos Lab**, where I help with data, AI products, and other fun things. Got an idea or a problem on your mind? Let's talk.
+What I'm building now is at **Canaos Lab**. Got an idea or a problem on your mind? Let's talk.
 
 <div align="center">
 
