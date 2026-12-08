@@ -10,4 +10,5 @@ I love working with data and building AI and data products.
 
 <br clear="right" />
 
-What I'm building now is at **Canaos Lab**. Got an idea or a problem on your mind? Let's talk.
+What I'm building now is at **Canaos Lab**.<br>
+Got an idea or a problem on your mind? Let's talk.
