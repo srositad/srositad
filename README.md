@@ -10,7 +10,7 @@ I love working with data and building AI products, especially agentic automation
 
 **Languages**
 
-<img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=3776AB" alt="Python" /> <img src="https://img.shields.io/badge/R-000000?style=flat-square&logo=r&logoColor=276DC3" alt="R" /> <img src="https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" /> <img src="https://img.shields.io/badge/HTML5-000000?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" />
+<img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=3776AB" alt="Python" /> <img src="https://img.shields.io/badge/R-000000?style=flat-square&logo=r&logoColor=276DC3" alt="R" /> <img src="https://img.shields.io/badge/SQL-000000?style=flat-square&logo=postgresql&logoColor=4169E1" alt="SQL" /> <img src="https://img.shields.io/badge/PySpark-000000?style=flat-square&logo=apachespark&logoColor=E25A1C" alt="PySpark" /> <img src="https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" /> <img src="https://img.shields.io/badge/HTML5-000000?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" />
 
 **AI Data Scientist**
 
